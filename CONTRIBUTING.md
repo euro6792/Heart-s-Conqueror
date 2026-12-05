@@ -2,6 +2,10 @@
 
 # CONTRIBUTING GUIDE
 
+# ⚠️ FREE PROJECT — NO COPYRIGHT DISPUTE RESOLUTION
+
+#### By contributing, you agree to share your work freely. If you wish to retain exclusive rights or expect copyright dispute resolution, please do not contribute.
+
 ## How to Contribute
 
 Welcome to Heart's Conqueror!
@@ -151,6 +155,30 @@ A contribution can be valuable even when it does not become part of the official
 
 We appreciate the time, creativity, and goodwill that people bring to this project.
 
+### Licensing of Contributions
+
+By submitting a contribution to Heart's Conqueror, you agree to license your contribution under the Apache License, Version 2.0.
+
+You retain ownership and copyright of your original contribution. You do not transfer ownership to the project founder.
+
+You grant everyone the permissions provided by Apache License 2.0 to use, modify, distribute, and develop your contribution.
+
+Only submit work that you created yourself or have the necessary rights and permissions to contribute.
+
+Third-party assets and materials may have separate licenses and must be identified accordingly.
+
+### Copyright and Ownership Responsibility
+
+By contributing to Heart's Conqueror, each contributor is responsible for ensuring that they have the necessary rights and permissions to submit their work.
+
+Contributions do not automatically transfer ownership or copyright to the project founder or other contributors.
+
+Heart's Conqueror does not claim ownership of contributors' original work and does not act as an authority to resolve copyright or ownership disputes between individuals.
+
+If a copyright or ownership dispute arises, the project founder will not undertake the role of mediator or arbitrator. The parties involved are responsible for resolving the matter through appropriate means.
+
+Contributions may be excluded from or removed from the project when there is a credible rights concern, without the project taking a position on ownership.
+
 Thank you for helping Heart's Conqueror grow.
 
 ---
@@ -162,6 +190,10 @@ Thank you for helping Heart's Conqueror grow.
 # HEART'S CONQUEROR
 
 # HƯỚNG DẪN ĐÓNG GÓP
+
+# ⚠️ DỰ ÁN MIỄN PHÍ — KHÔNG GIẢI QUYẾT TRANH CHẤP BẢN QUYỀN
+
+#### Khi đóng góp, bạn đồng ý chia sẻ tác phẩm của mình tự do. Nếu muốn giữ quyền độc quyền hoặc cần người sáng lập giải quyết tranh chấp bản quyền, xin vui lòng không đóng góp.
 
 ## Cách thức đóng góp
 
@@ -311,6 +343,30 @@ Chúng tôi mong muốn tạo ra một môi trường nơi mọi người có th
 Một đóng góp vẫn có thể mang giá trị, ngay cả khi nó không trở thành một phần của trò chơi chính thức.
 
 Chúng tôi trân trọng thời gian, sự sáng tạo và thiện chí mà mọi người dành cho dự án.
+
+### Giấy phép đối với đóng góp
+
+Khi gửi đóng góp cho Heart's Conqueror, bạn đồng ý cấp phép phần đóng góp của mình theo Apache License, phiên bản 2.0.
+
+Bạn vẫn giữ quyền sở hữu và quyền tác giả đối với đóng góp nguyên gốc của mình. Bạn không chuyển giao quyền sở hữu cho người sáng lập dự án.
+
+Bạn cấp cho mọi người các quyền sử dụng theo Apache License 2.0, bao gồm sử dụng, sửa đổi, phân phối và phát triển đóng góp của bạn.
+
+Chỉ gửi những nội dung do bạn tự tạo hoặc những nội dung mà bạn có đầy đủ quyền và sự cho phép cần thiết để đóng góp.
+
+Tài nguyên và nội dung từ bên thứ ba có thể sử dụng giấy phép riêng và cần được ghi nhận rõ ràng.
+
+### Trách nhiệm về bản quyền và quyền sở hữu
+
+Mỗi người đóng góp cho Heart's Conqueror có trách nhiệm bảo đảm rằng họ có đầy đủ quyền và sự cho phép cần thiết đối với nội dung mình gửi.
+
+Việc đóng góp không tự động chuyển giao quyền sở hữu hoặc quyền tác giả cho người sáng lập hay những người đóng góp khác.
+
+Heart's Conqueror không nhận quyền sở hữu đối với tác phẩm nguyên gốc của người đóng góp và không đóng vai trò cơ quan phân xử các tranh chấp về bản quyền hoặc quyền sở hữu giữa các cá nhân.
+
+Nếu phát sinh tranh chấp về bản quyền hoặc quyền sở hữu, người sáng lập dự án không đảm nhận vai trò hòa giải hay phân xử. Các bên liên quan tự chịu trách nhiệm giải quyết vấn đề bằng những phương thức phù hợp.
+
+Những đóng góp có thể bị loại khỏi hoặc gỡ khỏi dự án khi xuất hiện lo ngại đáng tin cậy về quyền sử dụng, mà không đồng nghĩa với việc dự án đưa ra kết luận về quyền sở hữu.
 
 Cảm ơn bạn đã cùng giúp Heart's Conqueror phát triển.
 
