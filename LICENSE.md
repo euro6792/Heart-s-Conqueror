@@ -1,7 +1,5 @@
 # HEART'S CONQUEROR — MIT LICENSE
 
-**Copyright (c) 2026 Heart's Conqueror contributors**
-
 ## Scope
 
 This license applies to the source code and software components of Heart's Conqueror.
@@ -25,8 +23,6 @@ This commitment does not restrict the rights granted by this license to create o
 ---
 
 # HEART'S CONQUEROR — GIẤY PHÉP MIT
-
-**Bản quyền (c) 2026 Những người đóng góp cho Heart's Conqueror**
 
 ## Phạm vi áp dụng
 
