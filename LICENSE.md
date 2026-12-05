@@ -4,7 +4,11 @@
 
 This license applies to the source code and software components of Heart's Conqueror.
 
-It does not apply to artwork, images, audio, music, visual designs, or other creative assets. The rights to those works remain with their respective creators unless otherwise stated by their authors.
+Contributors retain the copyright to their own contributions. By contributing source code to this project, contributors agree to make their contributions available under the MIT License.
+
+This license does not apply to artwork, images, audio, music, visual designs, or other creative assets. The rights to those works remain with their respective creators unless otherwise stated by their authors. Using these assets requires permission from their respective rights holders.
+
+Project documentation is not covered by this license unless explicitly stated otherwise.
 
 ## MIT License
 
@@ -28,7 +32,11 @@ This commitment does not restrict the rights granted by this license to create o
 
 Giấy phép này áp dụng cho mã nguồn và các thành phần phần mềm của Heart's Conqueror.
 
-Giấy phép này không áp dụng cho tranh ảnh, hình minh họa, âm thanh, âm nhạc, thiết kế hình ảnh hoặc những tài sản sáng tạo khác. Quyền đối với những tác phẩm đó vẫn thuộc về người sáng tạo tương ứng, trừ khi tác giả có quy định khác.
+Người đóng góp giữ quyền tác giả đối với phần đóng góp của mình. Khi đóng góp mã nguồn cho dự án, người đóng góp đồng ý cung cấp phần mã nguồn đó theo Giấy phép MIT.
+
+Giấy phép này không áp dụng cho tranh ảnh, hình minh họa, âm thanh, âm nhạc, thiết kế hình ảnh hoặc những tài sản sáng tạo khác. Quyền đối với những tác phẩm đó vẫn thuộc về người sáng tạo tương ứng, trừ khi tác giả có quy định khác. Việc sử dụng những tài sản này cần có sự cho phép của chủ sở hữu quyền tương ứng.
+
+Tài liệu của dự án không thuộc phạm vi của giấy phép này, trừ khi có quy định rõ ràng khác.
 
 ## Giấy phép MIT
 
@@ -43,3 +51,4 @@ PHẦN MỀM ĐƯỢC CUNG CẤP "NGUYÊN TRẠNG", KHÔNG CÓ BẤT KỲ BẢO 
 Trò chơi Heart's Conqueror chính thức do dự án phát hành được định hướng duy trì miễn phí cho người chơi.
 
 Cam kết này không hạn chế các quyền mà giấy phép trao cho người sử dụng mã nguồn để tạo ra hoặc thương mại hóa những dự án khác.
+# ❤️ HEART'S CONQUEROR
