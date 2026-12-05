@@ -107,6 +107,14 @@ We welcome creativity, discussion, collaboration, and thoughtful disagreement.
 
 *Created with a vision. Developed together.*
 
+## Support the Founder
+
+Heart's Conqueror is an independent project initiated and maintained by its founder.
+
+If you would like to support the founder financially and help make it possible to dedicate more time and resources to this project, please visit [SUPPORT.md](SUPPORT.md).
+
+All support is voluntary and sincerely appreciated.
+
 ---
 # HEART'S CONQUEROR - VIETNAMESE
 
@@ -216,3 +224,11 @@ Chúng tôi chào đón sự sáng tạo, thảo luận, hợp tác và cả nh�
 ---
 
 *Được khai sinh từ một tầm nhìn. Được phát triển bởi tất cả chúng ta.*
+
+## Ủng hộ người sáng lập
+
+Heart's Conqueror là một dự án độc lập do người sáng lập khởi xướng và duy trì.
+
+Nếu bạn muốn hỗ trợ tài chính cho người sáng lập, góp phần giúp họ có thêm thời gian và nguồn lực để tiếp tục phát triển dự án, vui lòng xem [SUPPORT.md](SUPPORT.md).
+
+Mọi sự ủng hộ đều hoàn toàn tự nguyện và đáng trân trọng.
