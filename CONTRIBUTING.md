@@ -157,15 +157,13 @@ We appreciate the time, creativity, and goodwill that people bring to this proje
 
 ### Licensing of Contributions
 
-By submitting a contribution to Heart's Conqueror, you agree to license your contribution under the Apache License, Version 2.0.
+Source code contributions are licensed under the MIT License.
 
-You retain ownership and copyright of your original contribution. You do not transfer ownership to the project founder.
+Contributors retain ownership and copyright of their original work. They grant everyone the rights provided by the MIT License to use, modify, distribute, and commercialize their code.
 
-You grant everyone the permissions provided by Apache License 2.0 to use, modify, distribute, and develop your contribution.
+Artwork, images, audio, music, designs, and other creative assets remain under the rights of their respective creators. Their use requires permission from the creators.
 
 Only submit work that you created yourself or have the necessary rights and permissions to contribute.
-
-Third-party assets and materials may have separate licenses and must be identified accordingly.
 
 ### Copyright and Ownership Responsibility
 
@@ -346,15 +344,13 @@ Chúng tôi trân trọng thời gian, sự sáng tạo và thiện chí mà m�
 
 ### Giấy phép đối với đóng góp
 
-Khi gửi đóng góp cho Heart's Conqueror, bạn đồng ý cấp phép phần đóng góp của mình theo Apache License, phiên bản 2.0.
+Các đóng góp về mã nguồn được cấp phép theo MIT License.
 
-Bạn vẫn giữ quyền sở hữu và quyền tác giả đối với đóng góp nguyên gốc của mình. Bạn không chuyển giao quyền sở hữu cho người sáng lập dự án.
+Người đóng góp vẫn giữ quyền sở hữu và quyền tác giả đối với tác phẩm nguyên gốc của mình. Họ cho phép mọi người sử dụng, chỉnh sửa, phân phối và thương mại hóa mã nguồn theo MIT License.
 
-Bạn cấp cho mọi người các quyền sử dụng theo Apache License 2.0, bao gồm sử dụng, sửa đổi, phân phối và phát triển đóng góp của bạn.
+Tranh ảnh, âm thanh, âm nhạc, thiết kế và những tài sản sáng tạo khác vẫn thuộc quyền của người sáng tạo tương ứng. Việc sử dụng những tài sản này cần có sự cho phép của tác giả.
 
 Chỉ gửi những nội dung do bạn tự tạo hoặc những nội dung mà bạn có đầy đủ quyền và sự cho phép cần thiết để đóng góp.
-
-Tài nguyên và nội dung từ bên thứ ba có thể sử dụng giấy phép riêng và cần được ghi nhận rõ ràng.
 
 ### Trách nhiệm về bản quyền và quyền sở hữu
 
