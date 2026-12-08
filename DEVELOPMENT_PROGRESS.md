@@ -133,3 +133,25 @@ Sử dụng mẫu dưới đây khi ghi nhận một cột mốc mới:
 - [Mô tả những gì đã hoàn thành hoặc đạt được.]
 
 **Trạng thái:** [Đang thực hiện / Hoàn thành / Tạm hoãn]
+
+---
+### [2026-12-06] — [Project Temporarily Paused]
+
+**Phase:** Temporary Pause
+
+**Details:**
+- I am temporarily pausing this project so I can focus on another project for a while.
+- The pause is expected to last approximately one month, until I update this file.
+
+**Status:** Paused
+
+---
+### [6/12/2026] — [Tạm hoãn dự án]
+
+**Giai đoạn:** Giai đoạn tạm hoãn
+
+**Chi tiết:**
+- Mình tạm thời tạm hoãn dự án một thời gian để mình thực hiện một dự án khác!
+- Thời gian tạm hoãn là khoảng 1 tháng, cho đến khi mình cập nhật file này!
+
+**Trạng thái:** Tạm hoãn
